@@ -22,9 +22,11 @@ export default function App() {
     <AppProvider isEmbeddedApp apiKey={apiKey}>
       <NavMenu>
         <Link to="/app" rel="home">
-          Home
+          产品管理
         </Link>
-        <Link to="/app/additional">Additional page</Link>
+        <Link to="/app/additional">
+          附加功能
+        </Link>
       </NavMenu>
       <Outlet />
     </AppProvider>
