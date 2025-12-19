@@ -22,34 +22,31 @@ export default function App() {
   return (
     <div className={styles.index}>
       <div className={styles.content}>
-        <h1 className={styles.heading}>A short heading about [your app]</h1>
+        <h1 className={styles.heading}>简易产品标签编辑器</h1>
         <p className={styles.text}>
-          A tagline about [your app] that describes your value proposition.
+          高效管理您的Shopify产品标签，提升产品可发现性和管理效率。
         </p>
         {showForm && (
           <Form className={styles.form} method="post" action="/auth/login">
             <label className={styles.label}>
-              <span>Shop domain</span>
+              <span>Shopify 商店域名</span>
               <input className={styles.input} type="text" name="shop" />
-              <span>e.g: my-shop-domain.myshopify.com</span>
+              <span>例如：my-shop.myshopify.com</span>
             </label>
             <button className={styles.button} type="submit">
-              Log in
+              开始使用
             </button>
           </Form>
         )}
         <ul className={styles.list}>
           <li>
-            <strong>Product feature</strong>. Some detail about your feature and
-            its benefit to your customer.
+            <strong>产品搜索</strong> - 快速查找和筛选产品
           </li>
           <li>
-            <strong>Product feature</strong>. Some detail about your feature and
-            its benefit to your customer.
+            <strong>标签管理</strong> - 高效编辑和管理产品标签
           </li>
           <li>
-            <strong>Product feature</strong>. Some detail about your feature and
-            its benefit to your customer.
+            <strong>批量操作</strong> - 支持多产品同时编辑
           </li>
         </ul>
       </div>
